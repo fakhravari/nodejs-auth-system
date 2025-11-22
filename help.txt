@@ -1,0 +1,18 @@
+ساخت مونگو در داکر
+docker run -d -p 27017:27017 --name mongodb mongo:latest
+
+URL اتصال همان است
+mongodb://localhost:27017
+
+
+
+✔ ثبت‌نام (Signup)
+http://localhost:3000/auth/signup
+
+
+✔ ورود (Login)
+http://localhost:3000/auth/login
+
+
+✔ داشبورد (فقط وقتی لاگین باشی)
+http://localhost:3000/dashboard
